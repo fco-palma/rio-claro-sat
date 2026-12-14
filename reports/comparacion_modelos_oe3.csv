@@ -1,0 +1,6 @@
+modelo,NSE,RMSE_m3s,MAE_m3s,R2
+LSTM,0.9373,22.841,10.238,0.9373
+XGBoost,0.932,23.78,7.53,0.932
+Random_Forest,0.9292,24.261,6.543,0.9292
+Regresion_Lineal_Ridge,0.8236,38.304,16.983,0.8236
+Persistencia (Baseline),0.5595,60.528,13.487,0.5595

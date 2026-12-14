@@ -1,0 +1,6 @@
+modelo,VP,FN,FP,VN,Sensibilidad_Recall_pct,Precision_pct,F1_Score,Accuracy_complementaria_pct,Cumple_Metas_OE5
+LSTM,8,3,3,1264,72.73,72.73,0.7273,99.53,True
+XGBoost,8,3,1,1266,72.73,88.89,0.8,99.69,True
+Random_Forest,6,5,1,1266,54.55,85.71,0.6667,99.53,False
+Ridge,6,5,1,1266,54.55,85.71,0.6667,99.53,False
+Persistencia,4,7,7,1260,36.36,36.36,0.3636,98.9,False

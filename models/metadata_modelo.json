@@ -1,0 +1,18 @@
+{
+  "modelo_ganador": "LSTM",
+  "metricas_ganador": {
+    "modelo": "LSTM",
+    "NSE": 0.9373,
+    "RMSE_m3s": 22.841,
+    "MAE_m3s": 10.238,
+    "R2": 0.9373
+  },
+  "lookback_dias": 7,
+  "umbrales_calibrados_m3s": {
+    "nivel_amarillo_P85": 112.0,
+    "nivel_amarillo_ascenso_dQ_P90": 60.0,
+    "referencia_P95": 221.35,
+    "caudal_fisico_desborde_P99": 596.35,
+    "nivel_rojo_desborde_P99": 558.76
+  }
+}

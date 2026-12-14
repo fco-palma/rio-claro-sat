@@ -1,0 +1,58 @@
+proyecto:
+  nombre: "SAT Hidrológico Río Claro - Talca"
+  version: "1.0.0"
+  semilla_aleatoria: 42
+
+datos:
+  ruta_raw: "data/raw"
+  ruta_interim: "data/interim"
+  ruta_processed: "data/processed"
+  ruta_reports: "reports"
+  archivos:
+    caudal: "caudal_diario_historico_7.txt"
+    precipitacion: "prep_diarias_historico_7.txt"
+    temp_media: "temp_med_diarias_historico_7.txt"
+    tmax: "tmax_diarias_historico_7.txt"
+    tmin: "tmin_diarias_historico_7.txt"
+
+cuenca:
+  prefijo_bna_principal: "0737"
+  palabras_clave_nombre:
+    - "CLARO"
+    - "LIRCAY"
+    - "TALCA"
+    - "CAMARICO"
+    - "RAUQUEN"
+    - "VILCHES"
+    - "PANGUE"
+    - "PELARCO"
+    - "SAN CLEMENTE"
+  estacion_objetivo: "07379002"        # RIO CLARO EN RAUQUEN
+  estaciones_caudal_entrada:
+    - "07372001"                       # RIO CLARO EN CAMARICO (aguas arriba)
+    - "07374001"                       # RIO LIRCAY EN PUENTE LAS RASTRAS (tributario)
+  estaciones_lluvia_entrada:
+    - "07378002"                       # TALCA U.C.
+    - "07374004"                       # VILCHES ALTO (precordillera)
+    - "07378003"                       # COLORADO
+    - "07374005"                       # HUAPI
+    - "07373003"                       # EL GUINDO
+    - "07373004"                       # SAN RAFAEL
+    - "07379002"                       # RIO CLARO EN RAUQUEN
+
+auditoria:
+  resolucion_detectada: "diaria"
+  horizonte_pronostico_dias: 1         # Ajuste formal Hito 1.1
+  umbral_completitud_minimo: 80.0
+  max_brecha_imputacion_dias: 3        # Imputación lineal solo <= 3 pasos
+  eventos_criticos_2023:
+    junio_inicio: "2023-06-20"
+    junio_fin: "2023-06-30"
+    agosto_inicio: "2023-08-15"
+    agosto_fin: "2023-08-26"
+
+modelamiento:
+  fecha_inicio_modelo: "1999-03-01"
+  proporcion_train: 0.80               # 80% train / 20% validación cronológica
+  lags_dias: [1, 2, 3, 5, 7]
+  ventanas_moviles_dias: [3, 7, 15, 30]
