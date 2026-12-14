@@ -32,3 +32,13 @@ Para adaptar esta arquitectura a otra cuenca pluvial chilena:
 1. Descargar las series históricas DGA en `data/raw/`.
 2. Actualizar en `config/params.yaml` el `prefijo_bna_principal`, `estacion_objetivo`, `estaciones_caudal_entrada` y `estaciones_lluvia_entrada`.
 3. Reejecutar el pipeline secuencial (`parser_dga.py` -> `features.py` -> `train.py` -> `backtesting.py`).
+
+## Equipo Formulador
+
+Proyecto desarrollado en **Ingeniería de Ejecución en Computación e Informática — Universidad Católica del Maule (UCM)** (Módulo Integrador II, ECI-324):
+
+- **M. Ignacia Acevedo**
+- **Luis Felipe Bahamondes**
+- **Joaquín Cárdenas**
+- **León Martínez**
+- **Francisco Palma**
