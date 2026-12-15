@@ -1,0 +1,60 @@
+﻿feature,descripcion,importancia_media_m3s
+Q_07379002_t0,Caudal Río Claro en Rauquén (Talca) [hoy (t0)],19.4309
+PP_cuenca_mean_acum3d,Lluvia Promedio areal cuenca Río Claro [acum3d],11.3119
+PP_cuenca_mean_t0,Lluvia Promedio areal cuenca Río Claro [hoy (t0)],6.1349
+Q_07374001_t0,Caudal Río Lircay en Las Rastras (tributario) [hoy (t0)],3.7388
+Q_07379002_lag1,Caudal Río Claro en Rauquén (Talca) [hace 1d (lag 1)],2.3503
+PP_cuenca_max_acum3d,PP_cuenca_max_acum3d,2.0755
+Q_07372001_t0,Caudal Río Claro en Camarico (aguas arriba) [hoy (t0)],2.0101
+PP_07378002_t0,Lluvia Pluviómetro Talca U.C. [hoy (t0)],1.8236
+PP_cuenca_max_t0,PP_cuenca_max_t0,1.7212
+Q_07374001_dQ_1d,Caudal Río Lircay en Las Rastras (tributario) [dQ_1d],1.6012
+PP_cuenca_mean_acum30d,Lluvia Promedio areal cuenca Río Claro [acum30d],1.3406
+Q_07379002_lag5,Caudal Río Claro en Rauquén (Talca) [hace 5d (lag 5)],1.2356
+PP_cuenca_mean_acum15d,Lluvia Promedio areal cuenca Río Claro [acum15d],1.0868
+PP_cuenca_mean_acum7d,Lluvia Promedio areal cuenca Río Claro [acum7d],1.0784
+PP_07374004_acum30d,Lluvia Pluviómetro Vilches Alto (precordillera) [acum30d],0.5953
+Q_07372001_dQ_1d,Caudal Río Claro en Camarico (aguas arriba) [dQ_1d],0.5892
+Q_07379002_lag2,Caudal Río Claro en Rauquén (Talca) [hace 2d (lag 2)],0.5671
+mes_sin,mes_sin,0.5645
+PP_07378002_acum30d,Lluvia Pluviómetro Talca U.C. [acum30d],0.5491
+Q_07379002_lag3,Caudal Río Claro en Rauquén (Talca) [hace 3d (lag 3)],0.4719
+PP_cuenca_max_acum30d,PP_cuenca_max_acum30d,0.4225
+PP_07374004_t0,Lluvia Pluviómetro Vilches Alto (precordillera) [hoy (t0)],0.4029
+Q_07379002_lag7,Caudal Río Claro en Rauquén (Talca) [hace 7d (lag 7)],0.3339
+Q_07374001_lag2,Caudal Río Lircay en Las Rastras (tributario) [hace 2d (lag 2)],0.3252
+PP_07378002_acum15d,Lluvia Pluviómetro Talca U.C. [acum15d],0.2964
+Q_07372001_lag3,Caudal Río Claro en Camarico (aguas arriba) [hace 3d (lag 3)],0.292
+Q_07374001_lag5,Caudal Río Lircay en Las Rastras (tributario) [hace 5d (lag 5)],0.2775
+Q_07374001_lag3,Caudal Río Lircay en Las Rastras (tributario) [hace 3d (lag 3)],0.2708
+Q_07374001_lag7,Caudal Río Lircay en Las Rastras (tributario) [hace 7d (lag 7)],0.2396
+PP_07378002_acum3d,Lluvia Pluviómetro Talca U.C. [acum3d],0.2296
+PP_07374004_acum15d,Lluvia Pluviómetro Vilches Alto (precordillera) [acum15d],0.2271
+Q_07372001_lag5,Caudal Río Claro en Camarico (aguas arriba) [hace 5d (lag 5)],0.1773
+PP_07378002_lag2,Lluvia Pluviómetro Talca U.C. [hace 2d (lag 2)],0.1764
+Q_07372001_lag7,Caudal Río Claro en Camarico (aguas arriba) [hace 7d (lag 7)],0.1709
+PP_07378002_acum7d,Lluvia Pluviómetro Talca U.C. [acum7d],0.1699
+PP_cuenca_max_acum15d,PP_cuenca_max_acum15d,0.1563
+PP_cuenca_max_lag2,PP_cuenca_max_lag2,0.1512
+Q_07372001_lag2,Caudal Río Claro en Camarico (aguas arriba) [hace 2d (lag 2)],0.134
+Q_07374001_dQ_2d,Caudal Río Lircay en Las Rastras (tributario) [dQ_2d],0.1272
+Q_07372001_lag1,Caudal Río Claro en Camarico (aguas arriba) [hace 1d (lag 1)],0.1194
+PP_07378002_lag1,Lluvia Pluviómetro Talca U.C. [hace 1d (lag 1)],0.0967
+PP_cuenca_max_acum7d,PP_cuenca_max_acum7d,0.0922
+PP_cuenca_mean_lag2,Lluvia Promedio areal cuenca Río Claro [hace 2d (lag 2)],0.0915
+Q_07374001_lag1,Caudal Río Lircay en Las Rastras (tributario) [hace 1d (lag 1)],0.0654
+PP_07374004_lag2,Lluvia Pluviómetro Vilches Alto (precordillera) [hace 2d (lag 2)],0.0588
+PP_cuenca_mean_lag1,Lluvia Promedio areal cuenca Río Claro [hace 1d (lag 1)],0.0583
+Q_07379002_dQ_2d,Variación acumulada caudal Rauquén (ΔQ 48h),0.0562
+Q_07379002_dQ_1d,Tasa de ascenso caudal Rauquén (ΔQ 24h),0.051
+PP_07374004_acum7d,Lluvia Pluviómetro Vilches Alto (precordillera) [acum7d],0.0486
+PP_07374004_acum3d,Lluvia Pluviómetro Vilches Alto (precordillera) [acum3d],0.0473
+Q_07372001_dQ_2d,Caudal Río Claro en Camarico (aguas arriba) [dQ_2d],0.0352
+PP_cuenca_mean_lag3,Lluvia Promedio areal cuenca Río Claro [hace 3d (lag 3)],0.0275
+PP_cuenca_max_lag1,PP_cuenca_max_lag1,0.0266
+PP_07374004_lag1,Lluvia Pluviómetro Vilches Alto (precordillera) [hace 1d (lag 1)],0.023
+mes_cos,mes_cos,0.0202
+PP_07378002_lag3,Lluvia Pluviómetro Talca U.C. [hace 3d (lag 3)],0.014
+PP_cuenca_max_lag3,PP_cuenca_max_lag3,0.0129
+PP_07374004_lag3,Lluvia Pluviómetro Vilches Alto (precordillera) [hace 3d (lag 3)],0.0065
+flag_imputado_Q,flag_imputado_Q,0.004

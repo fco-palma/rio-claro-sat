@@ -1,0 +1,397 @@
+{
+  "modelo_explicado": "LSTM",
+  "fecha_base_observacion": "2026-07-31",
+  "caudal_base_esperado_m3s": 189.62,
+  "caudal_pronosticado_raw_m3s": 581.72,
+  "caudal_pronosticado_t1_m3s": 581.72,
+  "aporte_neto_escenario_m3s": 392.09,
+  "top_impulsores_alza": [
+    {
+      "feature": "PP_cuenca_mean_t0",
+      "descripcion": "Lluvia Promedio areal cuenca Río Claro [hoy (t0)]",
+      "valor_observado": 22.486,
+      "impacto_m3s": 84.705
+    },
+    {
+      "feature": "PP_cuenca_mean_acum3d",
+      "descripcion": "Lluvia Promedio areal cuenca Río Claro [acum3d]",
+      "valor_observado": 42.157,
+      "impacto_m3s": 67.733
+    },
+    {
+      "feature": "Q_07374001_t0",
+      "descripcion": "Caudal Río Lircay en Las Rastras (tributario) [hoy (t0)]",
+      "valor_observado": 71.261,
+      "impacto_m3s": 58.659
+    },
+    {
+      "feature": "PP_cuenca_mean_acum15d",
+      "descripcion": "Lluvia Promedio areal cuenca Río Claro [acum15d]",
+      "valor_observado": 221.736,
+      "impacto_m3s": 36.084
+    },
+    {
+      "feature": "PP_07378002_t0",
+      "descripcion": "Lluvia Pluviómetro Talca U.C. [hoy (t0)]",
+      "valor_observado": 19.2,
+      "impacto_m3s": 31.295
+    }
+  ],
+  "top_factores_atenuantes": [],
+  "detalle_completo": [
+    {
+      "feature": "PP_cuenca_mean_t0",
+      "descripcion": "Lluvia Promedio areal cuenca Río Claro [hoy (t0)]",
+      "valor_observado": 22.486,
+      "impacto_m3s": 84.705
+    },
+    {
+      "feature": "PP_cuenca_mean_acum3d",
+      "descripcion": "Lluvia Promedio areal cuenca Río Claro [acum3d]",
+      "valor_observado": 42.157,
+      "impacto_m3s": 67.733
+    },
+    {
+      "feature": "Q_07374001_t0",
+      "descripcion": "Caudal Río Lircay en Las Rastras (tributario) [hoy (t0)]",
+      "valor_observado": 71.261,
+      "impacto_m3s": 58.659
+    },
+    {
+      "feature": "PP_cuenca_mean_acum15d",
+      "descripcion": "Lluvia Promedio areal cuenca Río Claro [acum15d]",
+      "valor_observado": 221.736,
+      "impacto_m3s": 36.084
+    },
+    {
+      "feature": "PP_07378002_t0",
+      "descripcion": "Lluvia Pluviómetro Talca U.C. [hoy (t0)]",
+      "valor_observado": 19.2,
+      "impacto_m3s": 31.295
+    },
+    {
+      "feature": "PP_cuenca_mean_acum7d",
+      "descripcion": "Lluvia Promedio areal cuenca Río Claro [acum7d]",
+      "valor_observado": 121.807,
+      "impacto_m3s": 27.521
+    },
+    {
+      "feature": "mes_sin",
+      "descripcion": "mes_sin",
+      "valor_observado": -0.5,
+      "impacto_m3s": 25.988
+    },
+    {
+      "feature": "mes_cos",
+      "descripcion": "mes_cos",
+      "valor_observado": -0.866,
+      "impacto_m3s": 25.531
+    },
+    {
+      "feature": "Q_07379002_t0",
+      "descripcion": "Caudal Río Claro en Rauquén (Talca) [hoy (t0)]",
+      "valor_observado": 370.439,
+      "impacto_m3s": 18.959
+    },
+    {
+      "feature": "flag_imputado_Q",
+      "descripcion": "flag_imputado_Q",
+      "valor_observado": 0.0,
+      "impacto_m3s": 15.616
+    },
+    {
+      "feature": "Q_07372001_dQ_2d",
+      "descripcion": "Caudal Río Claro en Camarico (aguas arriba) [dQ_2d]",
+      "valor_observado": -13.576,
+      "impacto_m3s": 0.0
+    },
+    {
+      "feature": "Q_07374001_dQ_1d",
+      "descripcion": "Caudal Río Lircay en Las Rastras (tributario) [dQ_1d]",
+      "valor_observado": 14.978,
+      "impacto_m3s": 0.0
+    },
+    {
+      "feature": "Q_07372001_lag7",
+      "descripcion": "Caudal Río Claro en Camarico (aguas arriba) [hace 7d (lag 7)]",
+      "valor_observado": 26.628,
+      "impacto_m3s": 0.0
+    },
+    {
+      "feature": "Q_07374001_lag2",
+      "descripcion": "Caudal Río Lircay en Las Rastras (tributario) [hace 2d (lag 2)]",
+      "valor_observado": 69.84,
+      "impacto_m3s": 0.0
+    },
+    {
+      "feature": "Q_07374001_dQ_2d",
+      "descripcion": "Caudal Río Lircay en Las Rastras (tributario) [dQ_2d]",
+      "valor_observado": 1.42,
+      "impacto_m3s": 0.0
+    },
+    {
+      "feature": "Q_07374001_lag3",
+      "descripcion": "Caudal Río Lircay en Las Rastras (tributario) [hace 3d (lag 3)]",
+      "valor_observado": 100.898,
+      "impacto_m3s": 0.0
+    },
+    {
+      "feature": "Q_07374001_lag5",
+      "descripcion": "Caudal Río Lircay en Las Rastras (tributario) [hace 5d (lag 5)]",
+      "valor_observado": 158.59,
+      "impacto_m3s": 0.0
+    },
+    {
+      "feature": "Q_07374001_lag7",
+      "descripcion": "Caudal Río Lircay en Las Rastras (tributario) [hace 7d (lag 7)]",
+      "valor_observado": 7.073,
+      "impacto_m3s": 0.0
+    },
+    {
+      "feature": "Q_07374001_lag1",
+      "descripcion": "Caudal Río Lircay en Las Rastras (tributario) [hace 1d (lag 1)]",
+      "valor_observado": 56.282,
+      "impacto_m3s": 0.0
+    },
+    {
+      "feature": "Q_07379002_dQ_1d",
+      "descripcion": "Tasa de ascenso caudal Rauquén (ΔQ 24h)",
+      "valor_observado": 93.381,
+      "impacto_m3s": 0.0
+    },
+    {
+      "feature": "Q_07379002_dQ_2d",
+      "descripcion": "Variación acumulada caudal Rauquén (ΔQ 48h)",
+      "valor_observado": -52.449,
+      "impacto_m3s": 0.0
+    },
+    {
+      "feature": "Q_07372001_dQ_1d",
+      "descripcion": "Caudal Río Claro en Camarico (aguas arriba) [dQ_1d]",
+      "valor_observado": 1.943,
+      "impacto_m3s": 0.0
+    },
+    {
+      "feature": "Q_07372001_lag1",
+      "descripcion": "Caudal Río Claro en Camarico (aguas arriba) [hace 1d (lag 1)]",
+      "valor_observado": 52.436,
+      "impacto_m3s": 0.0
+    },
+    {
+      "feature": "Q_07372001_lag3",
+      "descripcion": "Caudal Río Claro en Camarico (aguas arriba) [hace 3d (lag 3)]",
+      "valor_observado": 110.607,
+      "impacto_m3s": 0.0
+    },
+    {
+      "feature": "Q_07372001_lag5",
+      "descripcion": "Caudal Río Claro en Camarico (aguas arriba) [hace 5d (lag 5)]",
+      "valor_observado": 154.074,
+      "impacto_m3s": 0.0
+    },
+    {
+      "feature": "Q_07372001_lag2",
+      "descripcion": "Caudal Río Claro en Camarico (aguas arriba) [hace 2d (lag 2)]",
+      "valor_observado": 67.955,
+      "impacto_m3s": 0.0
+    },
+    {
+      "feature": "Q_07372001_t0",
+      "descripcion": "Caudal Río Claro en Camarico (aguas arriba) [hoy (t0)]",
+      "valor_observado": 54.38,
+      "impacto_m3s": 0.0
+    },
+    {
+      "feature": "PP_cuenca_mean_lag1",
+      "descripcion": "Lluvia Promedio areal cuenca Río Claro [hace 1d (lag 1)]",
+      "valor_observado": 18.793,
+      "impacto_m3s": 0.0
+    },
+    {
+      "feature": "Q_07379002_lag7",
+      "descripcion": "Caudal Río Claro en Rauquén (Talca) [hace 7d (lag 7)]",
+      "valor_observado": 170.93,
+      "impacto_m3s": 0.0
+    },
+    {
+      "feature": "Q_07379002_lag5",
+      "descripcion": "Caudal Río Claro en Rauquén (Talca) [hace 5d (lag 5)]",
+      "valor_observado": 857.484,
+      "impacto_m3s": 0.0
+    },
+    {
+      "feature": "Q_07379002_lag3",
+      "descripcion": "Caudal Río Claro en Rauquén (Talca) [hace 3d (lag 3)]",
+      "valor_observado": 764.592,
+      "impacto_m3s": 0.0
+    },
+    {
+      "feature": "Q_07379002_lag1",
+      "descripcion": "Caudal Río Claro en Rauquén (Talca) [hace 1d (lag 1)]",
+      "valor_observado": 277.059,
+      "impacto_m3s": 0.0
+    },
+    {
+      "feature": "Q_07379002_lag2",
+      "descripcion": "Caudal Río Claro en Rauquén (Talca) [hace 2d (lag 2)]",
+      "valor_observado": 422.888,
+      "impacto_m3s": 0.0
+    },
+    {
+      "feature": "PP_cuenca_mean_lag2",
+      "descripcion": "Lluvia Promedio areal cuenca Río Claro [hace 2d (lag 2)]",
+      "valor_observado": 0.879,
+      "impacto_m3s": 0.0
+    },
+    {
+      "feature": "PP_cuenca_mean_acum30d",
+      "descripcion": "Lluvia Promedio areal cuenca Río Claro [acum30d]",
+      "valor_observado": 335.1,
+      "impacto_m3s": 0.0
+    },
+    {
+      "feature": "PP_cuenca_max_lag1",
+      "descripcion": "PP_cuenca_max_lag1",
+      "valor_observado": 29.25,
+      "impacto_m3s": 0.0
+    },
+    {
+      "feature": "PP_cuenca_max_lag2",
+      "descripcion": "PP_cuenca_max_lag2",
+      "valor_observado": 5.1,
+      "impacto_m3s": 0.0
+    },
+    {
+      "feature": "PP_cuenca_max_acum3d",
+      "descripcion": "PP_cuenca_max_acum3d",
+      "valor_observado": 73.55,
+      "impacto_m3s": 0.0
+    },
+    {
+      "feature": "PP_cuenca_max_lag3",
+      "descripcion": "PP_cuenca_max_lag3",
+      "valor_observado": 16.25,
+      "impacto_m3s": 0.0
+    },
+    {
+      "feature": "PP_cuenca_max_acum7d",
+      "descripcion": "PP_cuenca_max_acum7d",
+      "valor_observado": 284.2,
+      "impacto_m3s": 0.0
+    },
+    {
+      "feature": "PP_cuenca_max_acum15d",
+      "descripcion": "PP_cuenca_max_acum15d",
+      "valor_observado": 460.1,
+      "impacto_m3s": 0.0
+    },
+    {
+      "feature": "PP_cuenca_max_t0",
+      "descripcion": "PP_cuenca_max_t0",
+      "valor_observado": 39.2,
+      "impacto_m3s": 0.0
+    },
+    {
+      "feature": "PP_cuenca_mean_lag3",
+      "descripcion": "Lluvia Promedio areal cuenca Río Claro [hace 3d (lag 3)]",
+      "valor_observado": 6.507,
+      "impacto_m3s": 0.0
+    },
+    {
+      "feature": "PP_07378002_lag1",
+      "descripcion": "Lluvia Pluviómetro Talca U.C. [hace 1d (lag 1)]",
+      "valor_observado": 21.6,
+      "impacto_m3s": 0.0
+    },
+    {
+      "feature": "PP_cuenca_max_acum30d",
+      "descripcion": "PP_cuenca_max_acum30d",
+      "valor_observado": 709.65,
+      "impacto_m3s": 0.0
+    },
+    {
+      "feature": "PP_07378002_lag2",
+      "descripcion": "Lluvia Pluviómetro Talca U.C. [hace 2d (lag 2)]",
+      "valor_observado": 0.0,
+      "impacto_m3s": 0.0
+    },
+    {
+      "feature": "PP_07378002_lag3",
+      "descripcion": "Lluvia Pluviómetro Talca U.C. [hace 3d (lag 3)]",
+      "valor_observado": 0.0,
+      "impacto_m3s": 0.0
+    },
+    {
+      "feature": "PP_07378002_acum15d",
+      "descripcion": "Lluvia Pluviómetro Talca U.C. [acum15d]",
+      "valor_observado": 152.1,
+      "impacto_m3s": 0.0
+    },
+    {
+      "feature": "PP_07378002_acum30d",
+      "descripcion": "Lluvia Pluviómetro Talca U.C. [acum30d]",
+      "valor_observado": 247.3,
+      "impacto_m3s": 0.0
+    },
+    {
+      "feature": "PP_07378002_acum3d",
+      "descripcion": "Lluvia Pluviómetro Talca U.C. [acum3d]",
+      "valor_observado": 40.8,
+      "impacto_m3s": 0.0
+    },
+    {
+      "feature": "PP_07378002_acum7d",
+      "descripcion": "Lluvia Pluviómetro Talca U.C. [acum7d]",
+      "valor_observado": 85.6,
+      "impacto_m3s": 0.0
+    },
+    {
+      "feature": "PP_07374004_lag1",
+      "descripcion": "Lluvia Pluviómetro Vilches Alto (precordillera) [hace 1d (lag 1)]",
+      "valor_observado": 22.1,
+      "impacto_m3s": 0.0
+    },
+    {
+      "feature": "PP_07374004_t0",
+      "descripcion": "Lluvia Pluviómetro Vilches Alto (precordillera) [hoy (t0)]",
+      "valor_observado": 39.2,
+      "impacto_m3s": 0.0
+    },
+    {
+      "feature": "PP_07374004_lag2",
+      "descripcion": "Lluvia Pluviómetro Vilches Alto (precordillera) [hace 2d (lag 2)]",
+      "valor_observado": 5.1,
+      "impacto_m3s": 0.0
+    },
+    {
+      "feature": "PP_07374004_lag3",
+      "descripcion": "Lluvia Pluviómetro Vilches Alto (precordillera) [hace 3d (lag 3)]",
+      "valor_observado": 7.9,
+      "impacto_m3s": 0.0
+    },
+    {
+      "feature": "PP_07374004_acum7d",
+      "descripcion": "Lluvia Pluviómetro Vilches Alto (precordillera) [acum7d]",
+      "valor_observado": 265.4,
+      "impacto_m3s": 0.0
+    },
+    {
+      "feature": "PP_07374004_acum3d",
+      "descripcion": "Lluvia Pluviómetro Vilches Alto (precordillera) [acum3d]",
+      "valor_observado": 66.4,
+      "impacto_m3s": 0.0
+    },
+    {
+      "feature": "PP_07374004_acum30d",
+      "descripcion": "Lluvia Pluviómetro Vilches Alto (precordillera) [acum30d]",
+      "valor_observado": 659.2,
+      "impacto_m3s": 0.0
+    },
+    {
+      "feature": "PP_07374004_acum15d",
+      "descripcion": "Lluvia Pluviómetro Vilches Alto (precordillera) [acum15d]",
+      "valor_observado": 421.0,
+      "impacto_m3s": 0.0
+    }
+  ]
+}
